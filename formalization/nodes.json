@@ -1,0 +1,300 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "For every $k\\ge1$, there are connected rooted triangle-free graphs\n$G_S$, indexed by subsets of $\\{0,\\dots,k-1\\}$, with\n$n=1+k(2k+3)$, $q=n-1+k$ and root degree $k$, such that\n\\[\n                 G_S\\to G_T\\quad\\Longleftrightarrow\\quad S\\subseteq T.\n\\]\nThus a single polynomial realizes every poset of size $k$ as an\ninduced suborder on rooted homomorphism classes.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "Even for connected graphs with one mark, no antisymmetric\nrelation $R$ on rooted homomorphism classes satisfies\n$A\\preceq A'\\Rightarrow [A]\\,R\\,[A']$.\nThe same holds for rooted isomorphism classes and for comparison at\nany single fixed $y\\in[0,1]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "Among connected triangle-free graphs with one mark, the least order\nat which equal polynomials can represent distinct rooted homomorphism\nclasses is five. At that size the two graphs must be a five-cycle\nand a four-cycle with a leaf, each marked at a vertex of degree two.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "Among connected graphs with a single mark, exactly $1+(m-2)^2$\nrooted homomorphism classes have a representative with polynomial $P_n$.\nOne is the bipartite class, which maps to all the others.\nThe others are indexed by integer pairs\n\\[\n (g,d),\\qquad g=5,7,\\ldots,n-1,\\qquad 0\\le d\\le n-g-1,\n\\]\nwhere $g$ is the length of the unique cycle and $d$ is the distance from\nthe mark to it. A rooted homomorphism from $(g,d)$ to $(h,e)$ exists\nexactly when\n\\begin{equation}\n g\\ge h\\quad\\text{and}\\quad g+2d\\ge h+2e .\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s5",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "Let $f:G\\to H$ be a vertex-surjective homomorphism. If\n$b_u\\le\\sum_{f(v)=u}a_v$ for every $u$, with all activities nonnegative,\nthen $\\rho(G;a)\\ge\\rho(H;b)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "For the induced weights of \\cite[\\S6.3, pp.~16--17]{faal}, the inequality\n$\\rho(G;a)\\ge\\rho(H;b)$ holds universally exactly for $0\\le y\\le1$ among $y\\ge0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "For $y\\ge1$, increasing marked weights moves the largest negative root\nweakly to the right. For $0\\le y\\le1$ it moves weakly to the left.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s8",
+      "contributor": null,
+      "identity": "collected:teimoori-faal-2026-root-homomorphism-order:2:s8",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+      },
+      "lineage": "collected:teimoori-faal-2026-root-homomorphism-order:s8",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "teimoori-faal-2026-root-homomorphism-order",
+      "scope": "in_scope",
+      "statement": "On connected triangle-free graphs the absolute difference between\nthe numbers of even and odd cliques equals the cycle rank. It is\nunbounded even among connected flat graphs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+      "toolchain": null,
+      "version": 2,
+      "work": "teimoori-faal-2026-root-homomorphism-order"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "teimoori-faal-2026-root-homomorphism-order",
+  "revision": 2,
+  "problem_ids": [
+    "teimoori-faal-2026-root-homomorphism-order"
+  ],
+  "topic": "Teimoori Faal’s Open Problem 6, first question, on ordering rooted graph pairs by largest negative clique roots",
+  "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "The first question of Teimoori Faal’s Open Problem 6 (§7, p. 18 of arXiv:2602.24151v1) has a negative answer for pointwise weak comparison of the largest negative roots, since a marked six-cycle and a marked five-cycle with a leaf have the same clique polynomial and distinct rooted homomorphism classes. For every finite poset we construct connected rooted graphs with one common polynomial whose rooted homomorphism order is that poset. We also count the classes in a unicyclic family and show that the weighted surjection inequality with summed exponents holds universally exactly for 0 ≤ y ≤ 1 among nonnegative parameters.",
+  "summary": "Odd cycle lengths and distances from the mark encode subset inclusion while preserving every clique coefficient. The least equal-polynomial obstruction among connected triangle-free graphs with one mark has five vertices.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+}

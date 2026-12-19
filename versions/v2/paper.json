@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 79210,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "0af9add553f3f2e3692d652e11e3dc22ecb7ed3d624c98f68787295103a8a774",
+      "sha256": "0af9add553f3f2e3692d652e11e3dc22ecb7ed3d624c98f68787295103a8a774"
+    },
+    "source": {
+      "bytes": 10393,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9d699ad4fb7e9f6e5164835982495a7a6142874f1da243e84b3845b24ee6cc74",
+      "sha256": "9d699ad4fb7e9f6e5164835982495a7a6142874f1da243e84b3845b24ee6cc74"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The first question of Teimoori Faal’s Open Problem 6 (§7, p. 18 of arXiv:2602.24151v1) has a negative answer for pointwise weak comparison of the largest negative roots, since a marked six-cycle and a marked five-cycle with a leaf have the same clique polynomial and distinct rooted homomorphism classes. For every finite poset we construct connected rooted graphs with one common polynomial whose rooted homomorphism order is that poset. We also count the classes in a unicyclic family and show that the weighted surjection inequality with summed exponents holds universally exactly for 0 ≤ y ≤ 1 among nonnegative parameters.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "6534eb060e355a35ba9f5ba2408fbf889dc210ee",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/6534eb060e355a35ba9f5ba2408fbf889dc210ee/D5/S3/Combinatorics/Graph/CliquePolynomial/FaalRootOrder.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 79210,
+      "sha256": "0af9add553f3f2e3692d652e11e3dc22ecb7ed3d624c98f68787295103a8a774",
+      "url": "/api/v1/collected-papers/teimoori-faal-2026-root-homomorphism-order/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T15:43:04.651006688Z",
+    "record": "teimoori-faal-2026-root-homomorphism-order",
+    "repository_name": "10.5281-zenodo.25421410-finite-posets-with-one-clique-polynomial-and-teimoori-faal-s-root-order",
+    "source": {
+      "bytes": 10393,
+      "sha256": "9d699ad4fb7e9f6e5164835982495a7a6142874f1da243e84b3845b24ee6cc74",
+      "url": "/api/v1/collected-papers/teimoori-faal-2026-root-homomorphism-order/files/source?version=2"
+    },
+    "title": "Finite posets with one clique polynomial and Teimoori Faal's root order question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T15:43:04.651006688Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "teimoori-faal-2026-root-homomorphism-order"
+  }
+}

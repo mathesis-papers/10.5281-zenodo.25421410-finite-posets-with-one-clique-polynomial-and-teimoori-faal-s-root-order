@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Finite posets with one clique polynomial and Teimoori Faal's root order question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/teimoori-faal-2026-root-homomorphism-order?version=2"
+license: "CC-BY-4.0"

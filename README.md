@@ -5,13 +5,15 @@
 The first question of Teimoori Faal’s Open Problem 6 (§7, p. 18 of arXiv:2602.24151v1) has a negative answer for pointwise weak comparison of the largest negative roots, since a marked six-cycle and a marked five-cycle with a leaf have the same clique polynomial and distinct rooted homomorphism classes. For every finite poset we construct connected rooted graphs with one common polynomial whose rooted homomorphism order is that poset. We also count the classes in a unicyclic family and show that the weighted surjection inequality with summed exponents holds universally exactly for 0 ≤ y ≤ 1 among nonnegative parameters.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25421411](https://doi.org/10.5281/zenodo.25421411)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25421410](https://doi.org/10.5281/zenodo.25421410)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [teimoori-faal-2026-root-homomorphism-order](https://mathesis-omega-research.apps.chrono-ai.fun/papers/teimoori-faal-2026-root-homomorphism-order?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Finite posets with one clique polynomial and Teimoori Faal's root order question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/teimoori-faal-2026-root-homomorphism-order?version=2
+Haobo Ma, Wenlin Zhang (2026). Finite posets with one clique polynomial and Teimoori Faal's root order question. Mathesis, version 2. https://doi.org/10.5281/zenodo.25421411
 
 ## Statement progress
 
